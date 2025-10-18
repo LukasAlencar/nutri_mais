@@ -1,0 +1,17 @@
+{
+    "name": "lucas/nutrimais",
+    "autoload": {
+        "psr-4": {
+            "Lucas\\Nutrimais\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Lucas Alencar",
+            "email": "lucas.alencar@intelly.com.br"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

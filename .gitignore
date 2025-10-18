@@ -1,0 +1,24 @@
+
+---
+
+## 📁 .gitignore
+
+```gitignore
+# Arquivos do Composer
+/vendor/
+/composer.lock
+
+# Variáveis de ambiente
+.env
+
+# Uploads e arquivos temporários
+/admin/upload/
+/upload/
+*.log
+*.tmp
+
+# IDEs / Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
